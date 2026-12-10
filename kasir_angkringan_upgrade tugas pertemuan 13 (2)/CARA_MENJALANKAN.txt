@@ -1,0 +1,15 @@
+KASIR ANGKRINGAN KOPI - VERSI FITUR LENGKAP
+
+Isi folder:
+- kasir_angkringan_lengkap.py : aplikasi Python Tkinter
+- angkringan.db              : database SQLite yang sudah memiliki tabel tambahan
+
+Cara menjalankan:
+1. Pastikan Python 3.8 atau lebih baru sudah terpasang.
+2. Simpan kedua file dalam folder yang sama.
+3. Jalankan terminal/CMD di folder tersebut.
+4. Ketik: python kasir_angkringan_lengkap.py
+
+Aplikasi memakai SQLite sehingga tidak memerlukan XAMPP/MySQL.
+Data transaksi lama pada database yang digunakan tetap dipertahankan.
+Sebelum mengganti database, simpan salinan cadangan terlebih dahulu.
